@@ -1,0 +1,7 @@
+torch==2.2.2
+torchvision==0.17.2
+timm==0.9.16
+einops==0.7.0
+numpy==1.26.4
+Pillow==12.2.0
+opencv-python-headless==4.11.0.86
