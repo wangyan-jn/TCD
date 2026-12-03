@@ -9,9 +9,9 @@ Yan Wang, Lei Meng, Zhuang Qi, Junjun Gu, Guoqing Chao, and Xiangxu Meng.
 
 | Dataset | Videos | Acc@1 | Acc@5 | Checkpoint |
 | --- | ---: | ---: | ---: | --- |
-| MSR-VTT | 2,990 | 63.14 | 88.73 | [msrvtt.pt](https://github.com/YasmineXXX/TCD/releases/download/v1.0/msrvtt.pt) |
-| ActivityNet | 4,915 | 92.59 | 98.80 | [activitynet.pt](https://github.com/YasmineXXX/TCD/releases/download/v1.0/activitynet.pt) |
-| Something-Something | 27,157 | 71.08 | 93.80 | [ssv2.pt](https://github.com/YasmineXXX/TCD/releases/download/v1.0/ssv2.pt) |
+| MSR-VTT | 2,990 | 63.14 | 88.73 | [msrvtt.pt](https://github.com/wangyan-jn/TCD/releases/download/v1.0/msrvtt.pt) |
+| ActivityNet | 4,915 | 92.59 | 98.80 | [activitynet.pt](https://github.com/wangyan-jn/TCD/releases/download/v1.0/activitynet.pt) |
+| Something-Something | 27,157 | 71.08 | 93.80 | [ssv2.pt](https://github.com/wangyan-jn/TCD/releases/download/v1.0/ssv2.pt) |
 
 ## Prepare data
 
